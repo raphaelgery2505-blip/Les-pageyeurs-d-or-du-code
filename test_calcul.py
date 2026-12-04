@@ -1,4 +1,4 @@
-from calcul import addition, soustraction
+from calcul import addition, soustraction, multiplication
 
 
 def test_addition():
