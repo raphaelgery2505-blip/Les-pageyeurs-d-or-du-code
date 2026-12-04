@@ -7,3 +7,6 @@ def test_addition():
 
 def test_soustraction():
     assert soustraction(5, 3) == 2
+
+def test_multiplication():
+    assert multiplication(3, 4) == 12
